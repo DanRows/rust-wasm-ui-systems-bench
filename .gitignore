@@ -1,0 +1,7 @@
+target/
+pkg/
+*.wasm
+__pycache__/
+*.py[cod]
+.DS_Store
+*.swp
