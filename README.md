@@ -1,5 +1,8 @@
 # Rust / WebAssembly UI Systems — Benchmarks & Architectural Playbooks
 
+[![CI](https://github.com/DanRows/rust-wasm-ui-systems-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/DanRows/rust-wasm-ui-systems-bench/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Clean-room architectural specifications and reproducible synthetic benchmarks for building **strict-CSP, zero-JS-framework, high-density web applications** compiled from **Rust to WebAssembly (WASM)**.
 
 > **Clean-Room Notice:** These specifications and synthetic payload benchmarks distill engineering lessons from **Titan V3** (a type-safe reactive UI framework built for **Fission Engine**). No proprietary component libraries, business routes, or production source code are included.
